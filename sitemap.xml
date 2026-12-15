@@ -1,37 +1,27 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://freelancerbros.example.com/</loc>
+    <loc>https://freelanceseohub.netlify.app/</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://freelancerbros.example.com/about.html</loc>
+    <loc>https://freelanceseohub.netlify.app/about</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://freelancerbros.example.com/services.html</loc>
+    <loc>https://freelanceseohub.netlify.app/services</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://freelancerbros.example.com/portfolio.html</loc>
+    <loc>https://freelanceseohub.netlify.app/portfolio</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://freelancerbros.example.com/blog.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://freelancerbros.example.com/contact.html</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://freelancerbros.example.com/login.html</loc>
+    <loc>https://freelanceseohub.netlify.app/contact</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
